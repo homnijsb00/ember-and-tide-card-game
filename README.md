@@ -16,13 +16,13 @@ https://make.fun/bounty/best-card-game-20261218-0000
 
 ## Screenshots
 
-![Title screen](screenshots/title.png)
+![Title screen](screenshots/01-title.jpg)
 
-![Duel table](screenshots/duel.png)
+![Duel table](screenshots/02-duel.jpg)
 
-![Victory screen](screenshots/win.png)
+![Victory screen](screenshots/03-win.jpg)
 
-![Defeat screen](screenshots/lose.png)
+![Defeat screen](screenshots/04-lose.jpg)
 
 ## Play
 
