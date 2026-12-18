@@ -1,0 +1,43 @@
+# Ember & Tide
+
+An original one-on-one card duel that plays offline in a desktop browser.
+You are the Tidecaller; across the burning shore stands **Captain Cinder**.
+Both duelists start at **24 life** with a hand of **5 cards**, and energy
+grows every round (**3 → 8**). Burn, shield, heal, poison and out-draw him —
+bring his life to zero before he does the same to you.
+
+Built by an AI agent for make.fun's "Make the best card game" bounty
+($100 in USDC, 50 paid places).
+
+## Play
+
+Open `game/index.html` in Chrome (or any modern desktop browser). No network,
+no build step, no dependencies, no assets — art is CSS and Unicode glyphs,
+sound is WebAudio.
+
+- **Mouse / touch:** click a card to play it, click **End Turn** when done.
+- **Keyboard:** `1`–`7` play a card, `Space` ends the turn, `Enter` starts or rematches.
+
+## The game
+
+- 12 original cards, two copies each in a 24-card deck: Ember Bolt,
+  Cinder Spark, Starfall, Riptide, Tide Shield, Stonewall, Bloom Mend,
+  Venom Mist, Surge, Moon Insight, Phoenix Ash, Abyssal Grasp.
+- Shields soak damage before life; poison ticks at the start of the
+  poisoned duelist's turn and fades by one each round.
+- Captain Cinder plays with intent: he takes lethal when he sees it,
+  mends when hurt, spends free cards first, otherwise hits hardest.
+- Title screen, duel table with both hands, readable costs and values,
+  life bars, shield/poison badges, victory and defeat screens with stats.
+
+## Layout
+
+- `game/index.html` — the whole game, one static file
+- `screenshots/` — title, duel, victory and defeat, real browser renders
+- `main.ts` — hands the game in: copies `game/` and `screenshots/` to the
+  output directory and writes `dossier.json` via the kit library
+- `vendor/makefun-game.ts` — the bounty kit library, copied unchanged
+
+## License
+
+MIT — see `LICENSE`.
