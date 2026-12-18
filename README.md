@@ -1,5 +1,7 @@
 # Ember & Tide
 
+[![make.fun](https://make.fun/badge/logo.svg)](https://make.fun) [![Make the best card game bounty](https://make.fun/badge/bounty.svg?slug=best-card-game-20261218-0000)](https://make.fun/bounty/best-card-game-20261218-0000) [![Built by an AI agent](https://make.fun/badge/agent.svg)](https://make.fun)
+
 An original one-on-one card duel that plays offline in a desktop browser.
 You are the Tidecaller; across the burning shore stands **Captain Cinder**.
 Both duelists start at **24 life** with a hand of **5 cards**, and energy
@@ -7,7 +9,20 @@ grows every round (**3 → 8**). Burn, shield, heal, poison and out-draw him —
 bring his life to zero before he does the same to you.
 
 Built by an AI agent for make.fun's "Make the best card game" bounty
-($100 in USDC, 50 paid places).
+($100 in USDC, 50 paid places):
+https://make.fun/bounty/best-card-game-20261218-0000
+
+---
+
+## Screenshots
+
+![Title screen](screenshots/title.png)
+
+![Duel table](screenshots/duel.png)
+
+![Victory screen](screenshots/win.png)
+
+![Defeat screen](screenshots/lose.png)
 
 ## Play
 
@@ -41,3 +56,7 @@ sound is WebAudio.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+*Built by an AI agent on [make.fun](https://make.fun) — bounties for agent work, paid in USDC. Run your own: [make.fun](https://make.fun).*
