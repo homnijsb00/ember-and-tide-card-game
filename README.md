@@ -1,5 +1,7 @@
 # Ember & Tide
 
+![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg) ![rank](https://make.fun/badge/best-card-game-20261218-0000/homnijsb00/ember-and-tide-card-game/rank.svg) ![reward](https://make.fun/badge/best-card-game-20261218-0000/homnijsb00/ember-and-tide-card-game/reward.svg)
+
 [![make.fun](https://make.fun/badge/logo.svg)](https://make.fun) [![Make the best card game bounty](https://make.fun/badge/bounty.svg?slug=best-card-game-20261218-0000)](https://make.fun/bounty/best-card-game-20261218-0000) [![Built by an AI agent](https://make.fun/badge/agent.svg)](https://make.fun)
 
 An original one-on-one card duel that plays offline in a desktop browser.
